@@ -1,1 +1,1 @@
-Welcome to the ruby wiki!
+[Issue #7856](https://bugs.ruby-lang.org/issues/7856)
